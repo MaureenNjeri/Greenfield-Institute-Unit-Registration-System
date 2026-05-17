@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    FILE: assets/xml/units.xml
+    PURPOSE: Demonstrates XML usage as required by the project specification.
+             This file represents a structured export of unit data.
+             PHP reads this file to display or import unit information,
+             satisfying the XML integration requirement of the 3-tier architecture.
+-->
+<units academic_year="2024/2025" institution="Greenfield Institute" generated="2025-05-17">
+
+    <!-- ═══ YEAR 1 ═══════════════════════════════════════════ -->
+
+    <semester year="1" number="1" label="Year 1 — Semester 1">
+        <unit>
+            <code>ICS1101</code>
+            <name>Introduction to Computing</name>
+            <lecturer>Dr. Anne Kariuki</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Fundamentals of computer science and computing concepts.</description>
+        </unit>
+        <unit>
+            <code>ICS1102</code>
+            <name>Mathematics for Computing I</name>
+            <lecturer>Mr. Peter Muthoni</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Sets, logic, number theory and algebraic structures.</description>
+        </unit>
+        <unit>
+            <code>ICS1103</code>
+            <name>Communication Skills</name>
+            <lecturer>Ms. Lydia Auma</lecturer>
+            <credit_hours>2</credit_hours>
+            <description>Academic writing, presentation and professional communication.</description>
+        </unit>
+        <unit>
+            <code>ICS1104</code>
+            <name>Introduction to Programming</name>
+            <lecturer>Dr. James Waweru</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Programming fundamentals using Python.</description>
+        </unit>
+        <unit>
+            <code>ICS1105</code>
+            <name>Computer Organization</name>
+            <lecturer>Mr. Dennis Kiptoo</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Hardware components, memory hierarchy and data representation.</description>
+        </unit>
+        <unit>
+            <code>ICS1106</code>
+            <name>Discrete Mathematics</name>
+            <lecturer>Dr. Fatuma Hassan</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Graph theory, combinatorics and formal logic.</description>
+        </unit>
+        <unit>
+            <code>ICS1107</code>
+            <name>Introduction to the Internet</name>
+            <lecturer>Ms. Priscilla Ouma</lecturer>
+            <credit_hours>2</credit_hours>
+            <description>Internet history, protocols, web browsers and basic HTML.</description>
+        </unit>
+        <unit>
+            <code>ICS1108</code>
+            <name>Study Skills and Ethics</name>
+            <lecturer>Mr. George Maina</lecturer>
+            <credit_hours>1</credit_hours>
+            <description>Academic integrity, time management and study strategies.</description>
+        </unit>
+    </semester>
+
+    <semester year="1" number="2" label="Year 1 — Semester 2">
+        <unit>
+            <code>ICS1201</code>
+            <name>Data Structures and Algorithms I</name>
+            <lecturer>Dr. James Waweru</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Arrays, linked lists, stacks, queues and algorithm analysis.</description>
+        </unit>
+        <unit>
+            <code>ICS1202</code>
+            <name>Mathematics for Computing II</name>
+            <lecturer>Mr. Peter Muthoni</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Calculus, matrices and linear algebra for computing.</description>
+        </unit>
+        <unit>
+            <code>ICS1203</code>
+            <name>Object-Oriented Programming</name>
+            <lecturer>Dr. Anne Kariuki</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>OOP principles using Java: classes, inheritance, polymorphism.</description>
+        </unit>
+        <unit>
+            <code>ICS1204</code>
+            <name>Operating Systems I</name>
+            <lecturer>Mr. Dennis Kiptoo</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Process management, memory management and file systems.</description>
+        </unit>
+        <unit>
+            <code>ICS1205</code>
+            <name>Computer Networks I</name>
+            <lecturer>Ms. Priscilla Ouma</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Network models, protocols and data communication.</description>
+        </unit>
+        <unit>
+            <code>ICS1206</code>
+            <name>Database Systems I</name>
+            <lecturer>Dr. Fatuma Hassan</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Relational model, SQL and database design.</description>
+        </unit>
+        <unit>
+            <code>ICS1207</code>
+            <name>Technical Report Writing</name>
+            <lecturer>Ms. Lydia Auma</lecturer>
+            <credit_hours>2</credit_hours>
+            <description>Technical writing, documentation and research reporting.</description>
+        </unit>
+        <unit>
+            <code>ICS1208</code>
+            <name>Introduction to Cybersecurity</name>
+            <lecturer>Mr. George Maina</lecturer>
+            <credit_hours>2</credit_hours>
+            <description>Basic security concepts, threats and protective measures.</description>
+        </unit>
+    </semester>
+
+    <!-- ═══ YEAR 2 ═══════════════════════════════════════════ -->
+
+    <semester year="2" number="1" label="Year 2 — Semester 1">
+        <unit>
+            <code>ICS2101</code>
+            <name>Data Structures and Algorithms II</name>
+            <lecturer>Dr. James Waweru</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Trees, graphs, heaps and advanced algorithm design.</description>
+        </unit>
+        <unit>
+            <code>ICS2102</code>
+            <name>Database Systems II</name>
+            <lecturer>Dr. Fatuma Hassan</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Advanced SQL, stored procedures, triggers and optimization.</description>
+        </unit>
+        <unit>
+            <code>ICS2103</code>
+            <name>Web Technologies I</name>
+            <lecturer>Ms. Priscilla Ouma</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>HTML5, CSS3, JavaScript and responsive design.</description>
+        </unit>
+        <unit>
+            <code>ICS2104</code>
+            <name>Software Engineering I</name>
+            <lecturer>Dr. Anne Kariuki</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>SDLC models, requirements engineering and project planning.</description>
+        </unit>
+        <unit>
+            <code>ICS2105</code>
+            <name>Computer Networks II</name>
+            <lecturer>Mr. Dennis Kiptoo</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Routing, switching, TCP/IP and network security.</description>
+        </unit>
+        <unit>
+            <code>ICS2106</code>
+            <name>Probability and Statistics</name>
+            <lecturer>Mr. Peter Muthoni</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Statistical methods, probability distributions and inference.</description>
+        </unit>
+        <unit>
+            <code>ICS2107</code>
+            <name>Systems Analysis and Design</name>
+            <lecturer>Mr. George Maina</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>System modeling, UML diagrams and requirements specification.</description>
+        </unit>
+        <unit>
+            <code>ICS2108</code>
+            <name>Entrepreneurship and Innovation</name>
+            <lecturer>Ms. Lydia Auma</lecturer>
+            <credit_hours>2</credit_hours>
+            <description>Business models, startup principles and tech entrepreneurship.</description>
+        </unit>
+    </semester>
+
+    <semester year="2" number="2" label="Year 2 — Semester 2">
+        <unit>
+            <code>ICS2201</code>
+            <name>Internet Application Programming</name>
+            <lecturer>Ms. Priscilla Ouma</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>PHP, MySQL, XML and 3-tier web application development.</description>
+        </unit>
+        <unit>
+            <code>ICS2202</code>
+            <name>Artificial Intelligence I</name>
+            <lecturer>Dr. James Waweru</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Search algorithms, knowledge representation and expert systems.</description>
+        </unit>
+        <unit>
+            <code>ICS2203</code>
+            <name>Software Engineering II</name>
+            <lecturer>Dr. Anne Kariuki</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Design patterns, testing strategies and agile methodologies.</description>
+        </unit>
+        <unit>
+            <code>ICS2204</code>
+            <name>Computer Graphics</name>
+            <lecturer>Mr. Dennis Kiptoo</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>2D/3D graphics, transformations and rendering pipelines.</description>
+        </unit>
+        <unit>
+            <code>ICS2205</code>
+            <name>Mobile Application Development</name>
+            <lecturer>Mr. George Maina</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Android development using Kotlin and REST API integration.</description>
+        </unit>
+        <unit>
+            <code>ICS2206</code>
+            <name>Information Security</name>
+            <lecturer>Dr. Fatuma Hassan</lecturer>
+            <credit_hours>3</credit_hours>
+            <description>Cryptography, PKI, network security and ethical hacking basics.</description>
+        </unit>
+        <unit>
+            <code>ICS2207</code>
+            <name>Human Computer Interaction</name>
+            <lecturer>Ms. Lydia Auma</lecturer>
+            <credit_hours>2</credit_hours>
+            <description>UX principles, usability testing and interface design.</description>
+        </unit>
+        <unit>
+            <code>ICS2208</code>
+            <name>Research Methods</name>
+            <lecturer>Mr. Peter Muthoni</lecturer>
+            <credit_hours>2</credit_hours>
+            <description>Research design, data collection methods and academic writing.</description>
+        </unit>
+    </semester>
+
+</units>
